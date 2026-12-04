@@ -1,6 +1,6 @@
 {
-  "name": "emo-a",
-  "version": "0.2.0",
+  "name": "@newjerseystyle/emo",
+  "version": "0.3.0",
   "description": "Project-level knowledge and an SDLC-shaped loop for coding agents (omo first): plans, lessons and closures shared through a git branch",
   "author": "NewJerseyStyle",
   "license": "MIT",
@@ -17,7 +17,9 @@
     "omo",
     "knowledge-base",
     "sdlc",
-    "lessons-learned"
+    "lessons-learned",
+    "opencode",
+    "emoc"
   ],
   "type": "module",
   "bin": {
@@ -41,9 +43,11 @@
     "typescript": "^5.8.2"
   },
   "exports": {
+    ".": "./src/kb/index.ts",
     "./cli": "./src/cli/main.ts",
     "./kb": "./src/kb/index.ts",
     "./skills/*": "./skills/*",
+    "./cli.js": "./dist/cli.js",
     "./package.json": "./package.json"
   }
 }

@@ -1,5 +1,9 @@
 # emo-a
 
+[![npm](https://img.shields.io/npm/v/@newjerseystyle/emo)](https://www.npmjs.com/package/@newjerseystyle/emo)
+[![license](https://img.shields.io/npm/l/@newjerseystyle/emo)](https://github.com/NewJerseyStyle/emo-a/blob/main/LICENSE)
+[![GitHub Repo](https://img.shields.io/github/stars/NewJerseyStyle/emo-a?style=flat-square)](https://github.com/NewJerseyStyle/emo-a)
+
 **Project-level knowledge for agent-driven development.** emo-a gives a team a near-SDLC loop around a coding agent (omo first): clarify → plan → execute → close → remember. Plans, decisions, lessons and closures live in the project's own git repository, on a dedicated `exp` branch, so the whole team's agents share them and nothing is lost when a session ends.
 
 > emo started as an OpenCode plugin (Evolve-My-OpenCode, v0.1). v0.2 is a rewrite: it no longer lives inside the agent. The data format and the process are ours; omo is reached only through a thin driver. See [docs/emo-a-design.md](docs/emo-a-design.md) for the design and [docs/vision.md](docs/vision.md) for why.
@@ -31,6 +35,20 @@ driver                                   runs omo over RPC, verifies the closure
 - **The runner does not trust the agent's word.** After each run the driver checks that a closure really exists and reminds the agent if not (we observed agents claiming work was done without calling a tool).
 
 ## Install
+
+### npm (programmatic use)
+
+```bash
+npm install @newjerseystyle/emo
+```
+
+Then use it in your code:
+```javascript
+import { openStore } from "@newjerseystyle/emo/kb";
+const store = openStore({ repo: "./my-project" });
+```
+
+### CLI (command-line)
 
 emo-a is a standalone CLI. It does not run inside a coding agent; it drives one (omo) and gives it skills.
 

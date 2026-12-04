@@ -8,6 +8,9 @@
         "@types/bun": "latest",
         "typescript": "^5.8.2",
       },
+      "peerDependencies": {
+        "git": ">=2.42",
+      },
     },
   },
   "packages": {
